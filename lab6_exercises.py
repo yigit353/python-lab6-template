@@ -10,7 +10,7 @@
 # - Complete each exercise below
 # - Test with: python test_lab6.py
 # 
-# TOTAL POINTS: 44
+# TOTAL POINTS: 50
 # ==========================================
 
 # ==========================================
@@ -472,7 +472,10 @@ def filter_by_length(strings, min_len):
 
 
 # ==========================================
-# DO NOT MODIFY BELOW THIS LINE
+# TEST YOUR SOLUTION
 # ==========================================
-if __name__ == "_main_":
-    print("Run 'python lab6_exercises.py' to test your solutions!")
+# From this lab's folder, run:
+#   python test_lab6.py
+# In VS Code, open test_lab6.py and choose Run Python File.
+# The test run prints all 16 results and your score out of 50.
+# Complete your answers in this file, then run the test file again.
