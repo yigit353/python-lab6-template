@@ -248,13 +248,34 @@ class TestLab6(unittest.TestCase):
 
 
 def calculate_score():
+    points_by_test = {
+        "test_exercise1_clean_filename": 2,
+        "test_exercise2_merge_dicts": 2,
+        "test_exercise3_filter_by_length": 2,
+        "test_exercise4_person_class": 2,
+        "test_exercise5_circle_inheritance": 2,
+        "test_exercise6_method_overriding": 2,
+        "test_exercise7_product_class": 3,
+        "test_exercise8_shoe_inheritance": 3,
+        "test_exercise9_bank_account_encapsulation": 3,
+        "test_exercise10_polymorphism": 3,
+        "test_exercise11_class_variables": 3,
+        "test_exercise12_string_representation": 3,
+        "test_exercise13_rectangle_encapsulation": 5,
+        "test_exercise14_class_static_methods": 5,
+        "test_exercise15_inheritance_method_chaining": 5,
+        "test_exercise16_composition_over_inheritance": 5,
+    }
     suite = unittest.TestLoader().loadTestsFromTestCase(TestLab6)
+    tests = [test for test in suite if isinstance(test, unittest.TestCase)]
     result = unittest.TextTestRunner(verbosity=2).run(suite)
-    # Simple score print
-    total = result.testsRun
-    passed = total - len(result.failures) - len(result.errors)
-    print(f"\nSCORE: {passed}/{total}")
+    unsuccessful = {test.id() for test, _ in result.failures + result.errors + result.skipped}
+    passed = [test for test in tests if test.id() not in unsuccessful]
+    score = sum(points_by_test[test._testMethodName] for test in passed)
+    maximum = sum(points_by_test.values())
+    print(f"\nSCORE: {score}/{maximum} points ({len(passed)}/{result.testsRun} tests passed)")
+    return result.wasSuccessful()
 
 
 if __name__ == "__main__":
-    calculate_score()
+    raise SystemExit(0 if calculate_score() else 1)
