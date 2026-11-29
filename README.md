@@ -1,4 +1,4 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/kPvCFn2F)
+[Accept Lab 6 in Classroom 50](https://classroom50.org/ISUCOE203/coe203-fall-2026/assignments/lab6/accept)
 
 # Lab 6: Object-Oriented Programming (OOP)
 
@@ -6,7 +6,7 @@
 
 Master Object-Oriented Programming concepts in Python! This lab introduces classes, inheritance, polymorphism, encapsulation, and advanced OOP patterns.
 
-**⏱️ Time Limit:** 100 minutes | **📊 Total Points:** 44
+**⏱️ Time Limit:** 100 minutes | **📊 Total Points:** 50
 
 ---
 
@@ -33,6 +33,10 @@ Open `lab6_exercises.py` and implement each function/class.
 python test_lab6.py
 ```
 
+You can also open `test_lab6.py` in VS Code and choose **Run Python File**.
+The test run shows all 16 results and your weighted score out of 50 points.
+No additional packages are needed for this direct test command.
+
 ### 5. Submit Your Work
 
 ```bash
@@ -56,7 +60,7 @@ git push
 | **A**   | Basic Concepts (1-6) | 12     | Easy       |
 | **B**   | OOP Concepts (7-12)  | 18     | Medium     |
 | **C**   | Advanced OOP (13-16) | 20     | Hard       |
-|         | **TOTAL**            | **44** |            |
+|         | **TOTAL**            | **50** |            |
 
 ---
 
